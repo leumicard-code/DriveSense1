@@ -1,0 +1,32 @@
+[package]
+name = "drivesense"
+version = "1.0.0"
+edition = "2024"
+authors = ["Shay Kadosh"]
+description = "Modern GTK 4 + libadwaita Disk Health (S.M.A.R.T.), Space Treemap, Storage Benchmark & Fake USB Verifier"
+
+[lib]
+name = "drivesense"
+path = "src/lib.rs"
+
+[[bin]]
+name = "drivesense"
+path = "src/main.rs"
+
+[dependencies]
+adw = { version = "0.9", package = "libadwaita", features = ["v1_6"] }
+anyhow = "1.0"
+async-channel = "2"
+clap = { version = "4.5", features = ["derive"] }
+dirs = "5"
+gtk = { version = "0.11", package = "gtk4", features = ["v4_14"] }
+libc = "0.2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+walkdir = "2.5"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="236" height="236" rx="56" fill="url(#bg)"/>
+  <!-- SSD Body -->
+  <rect x="46" y="54" width="164" height="148" rx="22" fill="#0F172A" fill-opacity="0.90"/>
+  <rect x="54" y="62" width="148" height="132" rx="16" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="3"/>
+  <!-- Health ECG Pulse -->
+  <polyline points="68,128 96,128 110,94 128,158 144,112 156,128 188,128"
+            fill="none" stroke="url(#pulse)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Status LEDs -->
+  <circle cx="80" cy="172" r="6" fill="#34D399"/>
+  <rect x="98" y="167" width="54" height="10" rx="5" fill="#94A3B8" fill-opacity="0.55"/>
+  <circle cx="176" cy="172" r="6" fill="#38BDF8"/>
+</svg>

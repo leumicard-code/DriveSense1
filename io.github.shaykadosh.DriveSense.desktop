@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=DriveSense
+Name[he]=DriveSense — בריאות דיסקים
+Comment=SSD/NVMe S.M.A.R.T. Health, Space Treemap, Benchmark & Fake USB Verifier
+Comment[he]=בריאות דיסקים S.M.A.R.T., מפת נפח אינטראקטיבית, בנצ׳מרק ובודק USB מזויף
+Exec=drivesense
+Icon=io.github.shaykadosh.DriveSense
+Terminal=false
+Type=Application
+Categories=System;Utility;GTK;
+Keywords=disk;smart;nvme;ssd;benchmark;treemap;usb;health;דיסק;בריאות;
+StartupWMClass=io.github.shaykadosh.DriveSense

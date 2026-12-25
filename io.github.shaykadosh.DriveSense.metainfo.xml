@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.shaykadosh.DriveSense</id>
+  <name>DriveSense</name>
+  <summary>SSD/NVMe S.M.A.R.T. Health, Space Treemap, Storage Benchmark &amp; Fake USB Verifier</summary>
+  <summary xml:lang="he">בריאות דיסקים S.M.A.R.T., מפת נפח אינטראקטיבית, בנצ׳מרק ובודק USB מזויף</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>
+      DriveSense is part of Shay Kadosh's Studio Desktop Suite. It unifies live
+      NVMe &amp; SATA S.M.A.R.T. health telemetry (zero-password via UDisks2), an
+      interactive squarified disk space treemap, a cache-evicted storage benchmark,
+      and a non-destructive F3-style fake USB capacity verifier in one modern
+      Rust + GTK 4 + libadwaita app.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.shaykadosh.DriveSense.desktop</launchable>
+  <releases>
+    <release version="1.0.0" date="2026-12-25"/>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>
